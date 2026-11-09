@@ -9,6 +9,10 @@ import TogglesBanner from './TogglesBanner';
 import SPHQBanner from './SPHQBanner';
 import CladdBanner from './CladdBanner';
 import SwiperStudioBanner from './SwiperStudioBanner';
+import BlackFridayBanner from './BlackFridayBanner';
+
+// Black Friday sale (until November 30): show only the sale banner instead of the random ones
+const showBlackFriday = true;
 
 const banners = ['cladd', 'paneflow', 'swiperstudio', 'toggles', 'sphq'];
 // keep the same banner across client-side navigations within one page load
@@ -113,13 +117,21 @@ export const Header = () => {
 
   return (
     <>
-      <CladdBanner className={showBanner === 'cladd' ? '' : 'hidden'} />
-      <PaneFlowBanner className={showBanner === 'paneflow' ? '' : 'hidden'} />
-      <SwiperStudioBanner
-        className={showBanner === 'swiperstudio' ? '' : 'hidden'}
-      />
-      <TogglesBanner className={showBanner === 'toggles' ? '' : 'hidden'} />
-      <SPHQBanner className={showBanner === 'sphq' ? '' : 'hidden'} />
+      {showBlackFriday ? (
+        <BlackFridayBanner />
+      ) : (
+        <>
+          <CladdBanner className={showBanner === 'cladd' ? '' : 'hidden'} />
+          <PaneFlowBanner
+            className={showBanner === 'paneflow' ? '' : 'hidden'}
+          />
+          <SwiperStudioBanner
+            className={showBanner === 'swiperstudio' ? '' : 'hidden'}
+          />
+          <TogglesBanner className={showBanner === 'toggles' ? '' : 'hidden'} />
+          <SPHQBanner className={showBanner === 'sphq' ? '' : 'hidden'} />
+        </>
+      )}
       {/* <NewYearBanner /> */}
       <header className="dark:border-dark-light dark:bg-dark/75 sticky top-0 z-50 border-b-[0.5px] border-black/10 bg-white/75 backdrop-blur-lg backdrop-saturate-200 dark:backdrop-blur-lg dark:backdrop-saturate-200">
         <Container className="flex h-16 items-center justify-between">
