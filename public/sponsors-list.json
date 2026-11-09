@@ -1,19 +1,179 @@
 [
   {
-    "createdAt": "2026-04-17 18:32:04",
+    "createdAt": "2026-09-11 08:35:06",
+    "title": "JS SEO WatchThis",
+    "link": "https://watchthis.dev",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/AOtukRJjnjUWelCb4n3I/MY36wXRWZZFOddbUwUxV/e4ed15d4343efb5b.png"
+  },
+  {
+    "createdAt": "2026-07-27 14:22:34",
+    "title": "Local SEO Canada",
+    "link": "https://prime-digital.ca/poprey-review/",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/1E9ELxtpPRvHQHUMUXqW/344WbcksDQNHn5jJxozF/7b24bec557d3dd9a.png"
+  },
+  {
+    "createdAt": "2026-07-22 09:35:02",
+    "title": "headshot.ltd",
+    "link": "https://headshot.ltd",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JnLwciPllpHMcuYenhhG/mCthn2gwm65EEoMd9yZS/e3afa0f9c25ebc79.png"
+  },
+  {
+    "createdAt": "2026-07-13 08:07:54",
+    "title": "fun88",
+    "link": "https://viet.fun88.com/",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/QLWPUy4BnhSJzMwwU1Cd/aaf341e68d3ab882.svg"
+  },
+  {
+    "createdAt": "2026-07-13 08:07:54",
+    "title": "fun88",
+    "link": "https://thai.fun88.com/",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/QLWPUy4BnhSJzMwwU1Cd/aaf341e68d3ab882.svg"
+  },
+  {
+    "createdAt": "2026-07-13 07:36:02",
+    "title": "jbo",
+    "link": "https://www.jbo675.com/th/",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/mvoaoFi3V83RO6BdgPp7/ff82cb5d7a05fad7.png"
+  },
+  {
+    "createdAt": "2026-05-13 01:18:46",
+    "title": "Play Sudoku",
+    "link": "https://sudoku.by",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/98e1e4d5e39a6b58.png"
+  },
+  {
+    "createdAt": "2026-05-13 01:18:46",
+    "title": "Play 2048",
+    "link": "https://2048.now",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/e0acafa1c64329c7.png"
+  },
+  {
+    "createdAt": "2026-05-13 01:18:46",
+    "title": "Transcribe Youtube Videos",
+    "link": "https://transcript.you",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/8f6dbae4c07fd353.png"
+  },
+  {
+    "createdAt": "2026-05-13 01:18:46",
+    "title": "Calculator",
+    "link": "https://calculator.now",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/73e48dc1f143adc1.png"
+  },
+  {
+    "createdAt": "2026-05-01 11:53:08",
+    "title": "Time Now",
+    "link": "https://time.now",
+    "plan": "Sponsor",
+    "image": "https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/ymxqzGnDmxMONPAYfO0a/c87e4c5943987199.png"
+  },
+  {
+    "createdAt": "2026-10-22T20:00:00.000Z",
+    "title": "ViewSnapStories",
+    "link": "https://viewsnapstories.com/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/viewsnapstories",
+    "image": "viewsnapstories.png",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-10-14T20:00:00.000Z",
+    "title": "Vlad vs Golf",
+    "link": "https://vladvsgolf.com/",
+    "plan": "Sponsor",
+    "ref": "https://vladvsgolf.com/",
+    "image": "vladvsgolf.svg",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-24T20:00:00.000Z",
+    "title": "siti non aams sicuri",
+    "link": "https://www.liceodiazce.it/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/siti-non-aams-sicuri-789de77a",
+    "image": "siti-non-aams-sicuri-789de77a.png",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-24T20:00:00.000Z",
+    "title": "JBO",
+    "link": "https://www.jbo88b.com/vn/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/jbo-vietnam",
+    "image": "jbo-vietnam.png",
+    "endDate": "2027-06-24T20:00:00.000Z",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-24T20:00:00.000Z",
+    "title": "Fun88",
+    "link": "https://www.fun88thf.com/th/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/fun88-thailand",
+    "image": "fun88-thailand.png",
+    "endDate": "2027-06-24T20:00:00.000Z",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-22T20:00:00.000Z",
+    "title": "online greek casino",
+    "link": "https://www.kaliteraonlinecasino.eu.com/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/online-greek-casino",
+    "image": "online-greek-casino.png",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-08T20:00:00.000Z",
+    "title": "TopKasynoOnline PL",
+    "link": "https://pl.topkasynoonline.com/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/topkasynoonline-pl",
+    "image": "topkasynoonline-pl.png",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-06-08T20:00:00.000Z",
+    "title": "Fun88",
+    "link": "https://global.fun88.com/",
+    "plan": "Silver Sponsor",
+    "ref": "https://opencollective.com/fun88-official",
+    "image": "fun88-official.png",
+    "endDate": "2027-06-08T20:00:00.000Z",
+    "active": true
+  },
+  {
+    "createdAt": "2026-05-14T20:00:00.000Z",
+    "title": "καλύτερα online casino στην ελλάδα",
+    "link": "https://www.jazzonline.gr/",
+    "plan": "Sponsor",
+    "ref": "https://opencollective.com/kalytera-online-casino-stin-ellada",
+    "image": "kalytera-online-casino-stin-ellada.png",
+    "endDate": "",
+    "active": true
+  },
+  {
+    "createdAt": "2026-04-22T20:00:00.000Z",
     "title": "Learn android development",
     "link": "https://bestforandroid.com/android-dev-learning-resources/",
     "plan": "Sponsor",
-    "image": "https://cdn.sponsors.nolimits4web.com/V1yjidY577Sl9rakPb9P/0QZur89RHhAGHCZ4rlpc/6bfe9ac0d4548459.png"
-  },
-  {
-    "createdAt": "2026-03-23T20:00:00.000Z",
-    "title": "Buy Tiktok Views",
-    "link": "https://buy.fans/buy-tiktok-views/",
-    "plan": "Sponsor",
-    "ref": "https://opencollective.com/buy-tiktok-views-buyfans",
-    "image": "buy-tiktok-views-buyfans.png",
-    "endDate": "",
+    "ref": "n4w",
+    "image": "https://cdn.sponsors.nolimits4web.com/V1yjidY577Sl9rakPb9P/0QZur89RHhAGHCZ4rlpc/6bfe9ac0d4548459.png",
+    "endDate": "2026-05-22T20:00:00.000Z",
     "active": true
   },
   {
@@ -33,16 +193,6 @@
     "plan": "Sponsor",
     "ref": "https://opencollective.com/bestpayidpokies",
     "image": "bestpayidpokies.png",
-    "endDate": "",
-    "active": true
-  },
-  {
-    "createdAt": "2026-01-23T20:00:00.000Z",
-    "title": "Transparencia en Casinos Online",
-    "link": "https://www.educatransparencia.cl/",
-    "plan": "Sponsor",
-    "ref": "https://opencollective.com/educatransparenciacl",
-    "image": "educatransparenciacl.png",
     "endDate": "",
     "active": true
   },
