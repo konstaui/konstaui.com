@@ -11,8 +11,8 @@ import CladdBanner from './CladdBanner';
 import SwiperStudioBanner from './SwiperStudioBanner';
 import BlackFridayBanner from './BlackFridayBanner';
 
-// Black Friday sale (until November 30): show only the sale banner instead of the random ones
-const showBlackFriday = true;
+// Black Friday sale: set to true to show only the sale banner instead of the random ones (reuse for the New Year sale)
+const showBlackFriday = false;
 
 const banners = ['cladd', 'paneflow', 'swiperstudio', 'toggles', 'sphq'];
 // keep the same banner across client-side navigations within one page load
