@@ -9,10 +9,10 @@ import TogglesBanner from './TogglesBanner';
 import SPHQBanner from './SPHQBanner';
 import CladdBanner from './CladdBanner';
 import SwiperStudioBanner from './SwiperStudioBanner';
-import BlackFridayBanner from './BlackFridayBanner';
+import SaleBanner from './SaleBanner';
 
-// Black Friday sale: set to true to show only the sale banner instead of the random ones (reuse for the New Year sale)
-const showBlackFriday = false;
+// Sale banner (e.g. Black Friday, New Year): shown instead of the random ones; set to null to hide
+const sale = { title: 'New Year Sale', emoji: '🎄' };
 
 const banners = ['cladd', 'paneflow', 'swiperstudio', 'toggles', 'sphq'];
 // keep the same banner across client-side navigations within one page load
@@ -117,8 +117,8 @@ export const Header = () => {
 
   return (
     <>
-      {showBlackFriday ? (
-        <BlackFridayBanner />
+      {sale ? (
+        <SaleBanner title={sale.title} emoji={sale.emoji} />
       ) : (
         <>
           <CladdBanner className={showBanner === 'cladd' ? '' : 'hidden'} />
@@ -132,7 +132,6 @@ export const Header = () => {
           <SPHQBanner className={showBanner === 'sphq' ? '' : 'hidden'} />
         </>
       )}
-      {/* <NewYearBanner /> */}
       <header className="dark:border-dark-light dark:bg-dark/75 sticky top-0 z-50 border-b-[0.5px] border-black/10 bg-white/75 backdrop-blur-lg backdrop-saturate-200 dark:backdrop-blur-lg dark:backdrop-saturate-200">
         <Container className="flex h-16 items-center justify-between">
           <div className="flex items-center space-x-6 text-black dark:text-white">
